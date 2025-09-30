@@ -28,6 +28,9 @@
 <h3>📝 Once I’ve Used</h3>
 
 <img src="https://img.shields.io/badge/MyBatis-555555?style=flat-square&logoColor=red" />
+<img src="https://img.shields.io/badge/JSP-007396?style=flat-square&logo=java&logoColor=white" />
+<img src="https://img.shields.io/badge/Servlet-6DB33F?style=flat-square&logo=java&logoColor=white" />
+<img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" /><br>
